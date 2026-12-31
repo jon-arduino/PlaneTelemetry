@@ -70,3 +70,7 @@ stronger than it is at the antenna: compare readings, and trust "Lost" and SNR m
 ## Tests
 
 `cd tests && make test`. `make screens` draws every page to PNG.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
