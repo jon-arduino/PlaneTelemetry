@@ -34,6 +34,9 @@ Positions, heights and the runway are a pretend field's until step 3.
 
 RadioLib prints a compiler warning about USB CDC. It is harmless here.
 
+**With PlatformIO instead**, no installing is needed: `extras/tools/esp.py run GroundStation` builds, flashes and shows
+Serial. See [extras/tools](extras/tools/README.md).
+
 ## Try it
 
 **Screens, one board.** Load `GroundStation`, open RemoteGFX and connect over BLE. The pretend flight parks,

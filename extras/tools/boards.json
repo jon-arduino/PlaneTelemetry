@@ -1,0 +1,15 @@
+{
+  "heltec_v4": {
+    "about": "Heltec WiFi LoRa 32 V4.2 (ESP32-S3R2, 16 MB flash, 2 MB quad PSRAM)",
+    "chip": "ESP32-S3",
+    "psram_mb": 2,
+    "flags": ["-DBOARD_HAS_PSRAM", "-DARDUINO_USB_CDC_ON_BOOT=1"],
+    "options": {
+      "board": "esp32-s3-devkitc-1",
+      "board_build.arduino.memory_type": "qio_qspi",
+      "board_upload.flash_size": "16MB",
+      "board_upload.maximum_size": "6553600",
+      "board_build.partitions": "default_16MB.csv"
+    }
+  }
+}

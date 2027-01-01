@@ -5,7 +5,9 @@
 // USE_LORA 1: packets from the radio, from the other board running LinkTest as SENDER.
 //
 // Until the GPS is added (step 3), this board's own position and the runway are the pretend field's.
+#ifndef USE_LORA            // extras/tools/esp.py --lora sets it
 #define USE_LORA 0
+#endif
 
 #include <PlaneTelemetry.h>
 #include <Board.h>
